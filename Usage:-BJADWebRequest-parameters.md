@@ -1,4 +1,4 @@
-# Usage - Understanding and Building the request object
+# Usage: Understanding and Building the request object
 ## Understanding the request object's options
 The following section outlines the parameters within the `BJADWebRequest` object and its effect on the `BJADWebComponent`.
 #### LoggerName 
