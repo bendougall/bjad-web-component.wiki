@@ -34,3 +34,19 @@ Sets the body to the byte[] to send, via the byte[] itself, the file to convert,
 ### Constructors
 - _Content_: The content to send
 - _Content_, `bjad.web.MediaType`: The content type to apply to the body
+
+# Example
+```java
+BJADWebRequest req = new BJADWebRequest();
+req.setUrl("http://localhost:52525/person");
+req.setMethod(HTTPMethodType.POST);
+
+Person p = new Person("FirstName", "LastName");
+
+BJADWebComponent component = new BJADWebComponent();
+component.setRequest(req);
+
+BJADWebResponse<Person> response = component.performWebCall(Person.class, new ObjectJSONStringBody(p));
+Person addedPerson = response.getData(); // This person object would have the ID property set
+System.out.println("Person Added, ID generated = " + addedPerson.getId());
+```
