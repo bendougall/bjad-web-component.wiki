@@ -1,0 +1,23 @@
+# BJAD Web Component
+This component is a wrapper of the Apache HTTP Client library that allows for calling web servers to download content (html content, images, etc...) as well as perform CRUD operations against RestAPIs and/or Web Services. 
+
+# Usage
+1. Build the request object 
+2. Instantiate the component with the request object 
+3. Call performWebCall passing the return data type (and body parameters if necessary)
+4. Get the result of the web operation from the BJADWebResponse bean returned from performWebCall
+
+# Building
+Assuming Maven is setup on your machine and has access to the MVN Central repository, the following build options can be used to build the component:
+- Build without dependency reports: mvn clean install site
+- Build with dependency reports: mvn clean install site -DdependencyReport=true
+
+# Dependencies
+- bjad:bjad-web-component:jar:1.0.0-SNAPSHOT [Information]
+    - org.apache.httpcomponents:httpclient:jar:4.5.12 (compile) [Information]
+    - org.apache.httpcomponents:httpcore:jar:4.4.13 (compile) [Information]
+    - commons-codec:commons-codec:jar:1.14 (compile) [Information]
+    - commons-logging:commons-logging:jar:1.2 (compile) [Information]
+    - com.fasterxml.jackson.core:jackson-databind:jar:2.11.0 (compile) [Information]
+    - com.fasterxml.jackson.core:jackson-annotations:jar:2.11.0 (compile) [Information]
+    - com.fasterxml.jackson.core:jackson-core:jar:2.11.0 (compile)
