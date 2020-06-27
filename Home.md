@@ -9,12 +9,12 @@ This component is a wrapper of the Apache HTTP Client library that allows for ca
 
 # Building
 Assuming Maven is setup on your machine and has access to the MVN Central repository, the following build options can be used to build the component:
-- Build without dependency reports: mvn clean install site
-- Build with dependency reports: mvn clean install site -DdependencyReport=true
+- Build without dependency reports: `mvn clean install site`
+- Build with dependency reports: `mvn clean install site -DdependencyReport=true`
 
 # Dependencies
 - bjad:bjad-web-component:jar:1.0.0-SNAPSHOT [Information]
-    - org.apache.httpcomponents:httpclient:jar:4.5.12 (compile) [Information]
+    - org.apache.httpcomponents:httpclient:jar:4.5.12 (compile) [Information] _(Excludes commons-codec in favour of the newest version)_
     - org.apache.httpcomponents:httpcore:jar:4.4.13 (compile) [Information]
     - commons-codec:commons-codec:jar:1.14 (compile) [Information]
     - commons-logging:commons-logging:jar:1.2 (compile) [Information]
