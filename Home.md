@@ -4,7 +4,7 @@ This component is a wrapper of the Apache HTTP Client library that allows for ca
 # Usage
 1. [Understanding the parameters of the BJADWebRequest](https://github.com/bendougall/bjad-web-component/wiki/Usage:-BJADWebRequest-parameters) 
 2. [Creating the BJADWebRequest object](https://github.com/bendougall/bjad-web-component/wiki/Usage:-Creating-BJADWebRequest-objects)
-3. [Instantiate the component with the request object] (https://github.com/bendougall/bjad-web-component/wiki/Usage:-Instantiate-the-component-with-the-request-object)
+3. [Instantiate the component with the request object](https://github.com/bendougall/bjad-web-component/wiki/Usage:-Instantiate-the-component-with-the-request-object)
 4. Call performWebCall passing the return data type (and body parameters if necessary)
 5. Get the result of the web operation from the BJADWebResponse bean returned from performWebCall
 
