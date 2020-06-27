@@ -6,7 +6,7 @@ This component is a wrapper of the Apache HTTP Client library that allows for ca
 2. [Creating the BJADWebRequest object](https://github.com/bendougall/bjad-web-component/wiki/Usage:-Creating-BJADWebRequest-objects)
 3. [Instantiate the component with the request object](https://github.com/bendougall/bjad-web-component/wiki/Usage:-Instantiate-the-component-with-the-request-object)
 4. (Optional) [Call performWebCall passing the return data type (and body parameters if necessary)](https://github.com/bendougall/bjad-web-component/wiki/Usage:-Applying-a-body-within-the-BJADWebRequest)
-   - Used for the operations that call the following HTTP Methods: POST, PUT, and PATCH 
+   - Needed for the operations that call the following HTTP Methods: POST, PUT, and PATCH 
 5. Get the result of the web operation from the BJADWebResponse bean returned from performWebCall
 
 # Building
