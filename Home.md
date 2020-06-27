@@ -2,10 +2,11 @@
 This component is a wrapper of the Apache HTTP Client library that allows for calling web servers to download content (html content, images, etc...) as well as perform CRUD operations against RestAPIs and/or Web Services. 
 
 # Usage
-1. Build the request object 
-2. Instantiate the component with the request object 
-3. Call performWebCall passing the return data type (and body parameters if necessary)
-4. Get the result of the web operation from the BJADWebResponse bean returned from performWebCall
+1. [Understanding the parameters of the BJADWebRequest](https://github.com/bendougall/bjad-web-component/wiki/Usage:-BJADWebRequest-parameters) 
+2. [Creating the BJADWebRequest object](https://github.com/bendougall/bjad-web-component/wiki/Usage:-Creating-BJADWebRequest-objects)
+3. Instantiate the component with the request object 
+4. Call performWebCall passing the return data type (and body parameters if necessary)
+5. Get the result of the web operation from the BJADWebResponse bean returned from performWebCall
 
 # Building
 Assuming Maven is setup on your machine and has access to the MVN Central repository, the following build options can be used to build the component:
