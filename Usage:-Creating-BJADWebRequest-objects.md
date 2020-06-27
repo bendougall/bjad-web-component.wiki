@@ -24,14 +24,14 @@ Properties in these files can also refer to other properties within the loaded r
 
 #### Example of using multiple property files to build a request to get a specific Person bean from an API
 Parent.properties
-```
+```properties
 BaseURL = http://localhost:52526/person
 CharacterSet = UTF-8
 ConnectionTimeout = 5000
 ReadTimeout = 5000
 ```
 GetPerson.properties
-```
+```properties
 AdditionalPropertyFile.1 = classpath:Parent.properties
 
 URL = ${BaseURL}/${person.id}
