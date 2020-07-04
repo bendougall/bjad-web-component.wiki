@@ -24,7 +24,7 @@ _Excludes the commons-codec that comes with httpclient 4.5.12 in favour of the n
     - org.apache.httpcomponents:httpcore:jar:4.4.13 (compile) [Information]
     - commons-codec:commons-codec:jar:1.14 (compile) [Information]
     - commons-logging:commons-logging:jar:1.2 (compile) [Information]
-    - com.fasterxml.jackson.core:jackson-databind:jar:2.11.0 (compile) [Information]
-    - com.fasterxml.jackson.core:jackson-annotations:jar:2.11.0 (compile) [Information]
-    - com.fasterxml.jackson.core:jackson-core:jar:2.11.0 (compile)
+    - com.fasterxml.jackson.core:jackson-databind:jar:2.11.1 (compile) [Information]
+    - com.fasterxml.jackson.core:jackson-annotations:jar:2.11.1 (compile) [Information]
+    - com.fasterxml.jackson.core:jackson-core:jar:2.11.1 (compile)
 ```
