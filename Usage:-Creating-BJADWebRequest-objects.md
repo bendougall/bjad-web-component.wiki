@@ -2,7 +2,7 @@
 There are two options for building the request objects for the BJAD Web Component to use. Both options are outlined below.
 
 ### Creating the request from property files.
-Using the bjad.web.properties.EnhancedPropertyHelper class, you can create BJADWebRequest beans from properties and/or property files.
+Using the bjad.web.properties.EnhancedPropertyHelper class (Full Details: https://github.com/bendougall/bjad-web-component/wiki/Enhanced-Property-Helper), you can create BJADWebRequest beans from properties and/or property files.
 The following properties are looked for when this option is used:
 - URL = The url to call
 - HTTPMethod = The HTTP method to call against the remote web server. Must match one of the options in bjad.web.HTTPMethodType
