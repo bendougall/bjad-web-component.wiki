@@ -17,14 +17,14 @@ Assuming Maven is setup on your machine and has access to the MVN Central reposi
 Latest auto build result: https://github.com/bendougall/bjad-web-component/runs/813853528?check_suite_focus=true
 
 # Dependencies
-_Excludes the commons-codec that comes with httpclient 4.5.12 in favour of the newest version_
+_Excludes the commons-codec that comes with httpclient 4.5.13 in favour of the newest version_
 ```
 - bjad:bjad-web-component:jar:1.0.0-SNAPSHOT [Information]
-    - org.apache.httpcomponents:httpclient:jar:4.5.12 (compile) [Information] 
-    - org.apache.httpcomponents:httpcore:jar:4.4.13 (compile) [Information]
-    - commons-codec:commons-codec:jar:1.14 (compile) [Information]
+    - org.apache.httpcomponents:httpclient:jar:4.5.13 (compile) [Information] 
+    - org.apache.httpcomponents:httpcore:jar:4.4.14 (compile) [Information]
+    - commons-codec:commons-codec:jar:1.15 (compile) [Information]
     - commons-logging:commons-logging:jar:1.2 (compile) [Information]
-    - com.fasterxml.jackson.core:jackson-databind:jar:2.11.1 (compile) [Information]
-    - com.fasterxml.jackson.core:jackson-annotations:jar:2.11.1 (compile) [Information]
-    - com.fasterxml.jackson.core:jackson-core:jar:2.11.1 (compile)
+    - com.fasterxml.jackson.core:jackson-databind:jar:2.12.1 (compile) [Information]
+    - com.fasterxml.jackson.core:jackson-annotations:jar:2.12.1 (compile) [Information]
+    - com.fasterxml.jackson.core:jackson-core:jar:2.12.1 (compile)
 ```
